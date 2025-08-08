@@ -82,7 +82,6 @@ form header {
 .form-label {
     margin-top: 10px;
     margin-left: -240px; 
-    font-weight: 500;
     font-size: 18px;
 }
 
@@ -116,8 +115,7 @@ document.addEventListener("DOMContentLoaded", function() {
     form.addEventListener("submit", function(event) {
         const password = document.getElementById("password").value;
         const confirm = document.getElementById("confirm-password").value;
-
-        if (password !== confirm) {
+         if (password !== confirm) {
             alert("Passwords do not match.");
             event.preventDefault();
         }

@@ -139,9 +139,9 @@ body {
 }
 .button-group {
   display: flex;
-  justify-content: flex-start; /* NEW: left-aligns contents */
+  justify-content: flex-start; 
   margin-top: 30px;
-  gap: 14px; /* Adds space between buttons */
+  gap: 14px; 
   max-width: 100%;
 }
 

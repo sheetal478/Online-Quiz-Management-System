@@ -10,7 +10,6 @@ session_start();
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
   <style>
-    /* DON’T TOUCH BACKGROUND IMAGE */
     .bg-image {
       background-image: linear-gradient(rgba(0,0,50,0.7),rgba(0,0,50,0.7)), url(tech2.jpg);
       height: 100vh;

@@ -14,7 +14,7 @@ session_start();
   box-sizing: border-box;
   }
 .bg-image{
-  background-image:linear-gradient(rgba(0,0,40,0.8),rgba(0,0,40,0.8)),url(tech2.jpg);
+  background-image:linear-gradient(rgba(0,0,40,0.7),rgba(0,0,40,0.7)),url(tech2.jpg);
   height: 100vh;
   background-repeat: no-repeat;
   background-size: cover;
